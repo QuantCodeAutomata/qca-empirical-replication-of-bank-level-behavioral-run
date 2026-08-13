@@ -1,0 +1,9 @@
+,Retail share,Retail share,Retail share,Uninsured share,Uninsured share,Uninsured share,LA_reg,LA_reg,LA_reg,LA_equal,LA_equal,LA_equal
+,coef,se,stars,coef,se,stars,coef,se,stars,coef,se,stars
+sigma_bt,0.3403,0.063,***,0.0141,0.0153,,0.0551,0.0031,***,0.055,0.0031,***
+sigma_bt:retail_share,-0.306,0.0672,***,,,,,,,,,
+sigma_bt:uninsured_share,,,,0.11,0.0414,***,,,,,,
+sigma_bt:LA_reg,,,,,,,-0.0109,0.0024,***,,,
+sigma_bt:LA_equal,,,,,,,,,,-0.009,0.0023,***
+N,8909.0,,,8909.0,,,8909.0,,,8909.0,,
+R2_within,0.0592,,,0.0571,,,0.0594,,,0.0586,,

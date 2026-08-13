@@ -1,0 +1,24 @@
+statistic,value
+N (bank-quarter obs),8909
+N unique banks,232
+First quarter,2001Q3
+Last quarter,2024Q4
+Mean retail share,0.9317
+SD retail_share,0.0281
+Mean uninsured share,0.3692
+SD uninsured_share,0.0294
+Mean transaction share,0.1502
+SD txn_share,0.0161
+Mean core share,0.9317
+SD core_share,0.0281
+Mean consumer-loan share,0.0081
+SD cons_loan_share,0.0022
+Mean sigma_bt,0.0587
+SD sigma_bt,0.033
+Mean delta_cr,0.0032
+SD delta_cr,0.0062
+Small-bank obs,798
+Small-bank share,0.0896
+Raw retail-share violations,3
+Raw uninsured violations,30
+sigma_bt > 1 (post-winsor),0

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+*.csv
+*.json
+data/raw/
+data/interim/
+data/processed/*.parquet
+!results/tables/*.csv
+!results/tables/*.json
+.pytest_cache/
+*.log
+*.tmp

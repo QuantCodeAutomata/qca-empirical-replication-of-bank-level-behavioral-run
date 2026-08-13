@@ -1,0 +1,12 @@
+,Retail×PostSVB_v1,Retail×PostSVB_v1,Retail×PostSVB_v1,Retail×PostSVB_v2,Retail×PostSVB_v2,Retail×PostSVB_v2,LA_reg×PostSVB_v1,LA_reg×PostSVB_v1,LA_reg×PostSVB_v1
+,coef,se,stars,coef,se,stars,coef,se,stars
+sigma_bt,0.3388,0.063,***,0.3401,0.063,***,0.0554,0.0031,***
+sigma_bt:retail_share,-0.3041,0.0672,***,-0.3056,0.0672,***,,,
+sigma_bt:PostSVB_v1,0.0804,0.47,,,,,-0.072,0.033,**
+sigma_bt:retail_share:PostSVB_v1,-0.1618,0.486,,,,,,,
+sigma_bt:PostSVB_v2,,,,0.0433,0.5061,,,,
+sigma_bt:retail_share:PostSVB_v2,,,,-0.1091,0.5227,,,,
+sigma_bt:LA_reg,,,,,,,-0.0109,0.0024,***
+sigma_bt:LA_reg:PostSVB_v1,,,,,,,-0.0016,0.014,
+N,8909.0,,,8909.0,,,8909.0,,
+R2_within,0.0597,,,0.0594,,,0.0599,,

@@ -1,0 +1,97 @@
+# FFIEC Call Report Variable Mapping
+# Maps conceptual variables to Call Report item codes.
+# Line items may change across quarters; entries are annotated with effective dates.
+# Source: FFIEC Call Report instructions (various years).
+
+# ─── Deposits ──────────────────────────────────────────────────────────────────
+deposits:
+  consolidated_total:
+    rcfd: RCFD2200
+    description: "Total deposits (all offices, consolidated)"
+    note: "Use as primary; fall back to domestic + foreign if unavailable."
+
+  domestic_total:
+    rcon: RCON2200
+    description: "Total deposits in domestic offices"
+
+  foreign_total:
+    rcfn: RCFN2200
+    description: "Total deposits in foreign offices"
+
+  brokered:
+    rcfd: RCON2365
+    description: "Brokered deposits"
+    note: "Set to 0 if missing for retail-share calculation."
+
+  uninsured:
+    rcfd: RCFD5597
+    description: "Estimated uninsured deposits"
+    note: "Available from 1994 onward with some gaps."
+
+  noninterest_demand:
+    rcon: RCON2210
+    description: "Noninterest-bearing demand deposits (domestic offices)"
+
+  interest_transaction:
+    rcon: RCON3187
+    description: "Interest-bearing transaction accounts (NOW, ATS)"
+
+# ─── Large Time Deposits ────────────────────────────────────────────────────────
+large_time_deposits:
+  pre_2010:
+    rcon: RCON2604
+    threshold_usd: 100000
+    effective_through: "2009-Q4"
+    description: "Time deposits of $100,000 or more"
+
+  post_2010:
+    rcon: RCON2604
+    threshold_usd: 250000
+    effective_from: "2010-Q1"
+    description: "Time deposits of $250,000 or more (threshold raised by FDIC)"
+
+# ─── Balance Sheet ─────────────────────────────────────────────────────────────
+balance_sheet:
+  cash:
+    rcfd: RCFD0010
+    description: "Cash and balances due from depository institutions"
+
+  total_assets:
+    rcfd: RCFD2170
+    description: "Total assets (consolidated)"
+
+# ─── Loans ─────────────────────────────────────────────────────────────────────
+loans:
+  total_loans:
+    rcfd: RCFD1400
+    description: "Total loans and lease financing receivables (net)"
+    note: "Use RCFD2122 (gross) as alternative if RCFD1400 unavailable."
+
+  consumer_loans:
+    rcfd: RCFD1975
+    description: "Loans to individuals (consumer loans)"
+    note: "Includes credit cards, other revolving credit, auto, student loans."
+
+# ─── Bank Identifiers ──────────────────────────────────────────────────────────
+identifiers:
+  primary:
+    field: RSSD_ID
+    description: "Federal Reserve RSSD identifier (preferred for panel continuity)"
+  secondary:
+    field: CERT
+    description: "FDIC certificate number"
+  charter_class:
+    field: CHRTAGNT
+    description: "Chartering agent (OCC, Fed, FDIC, state) for institution-type filtering"
+
+# ─── Reporting Unit ────────────────────────────────────────────────────────────
+units:
+  monetary: "thousands of USD"
+  note: "$1 billion threshold = 1,000,000 in raw units (thousands)."
+
+# ─── Filing Schedules ──────────────────────────────────────────────────────────
+schedules:
+  RC: "Balance Sheet"
+  RC_E: "Deposit Liabilities"
+  RC_O: "Other Data for Deposit Insurance and FICO Assessments (includes uninsured)"
+  RC_C: "Loans and Lease Financing Receivables"

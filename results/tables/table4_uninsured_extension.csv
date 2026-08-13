@@ -1,0 +1,8 @@
+,Retail + Uninsured,Retail + Uninsured,Retail + Uninsured,LA_reg + Uninsured,LA_reg + Uninsured,LA_reg + Uninsured
+,coef,se,stars,coef,se,stars
+sigma_bt,0.2938,0.0665,***,0.0253,0.0151,*
+sigma_bt:retail_share,-0.2876,0.0672,***,,,
+sigma_bt:uninsured_share,0.0791,0.0408,*,0.0804,0.0407,*
+sigma_bt:LA_reg,,,,-0.0103,0.0025,***
+N,8909.0,,,8909.0,,
+R2_within,0.0596,,,0.0598,,
